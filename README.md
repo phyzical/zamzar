@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://paypal.me/xx" rel="nofollow"><img src="https://img.shields.io/badge/Paypal-Donate-%2300457C.svg?logo=paypal&style=flat" alt="Paypal" data-canonical-src="https://img.shields.io/badge/Paypal-Donate-%2300457C.svg?logo=buy-me-a-coffee&style=flat" style="max-width:100%;"></a>
-  <a href="https://buymeacoffee.com/xx" rel="nofollow"><img src="https://img.shields.io/badge/Coffee-Donate-%23FF813F.svg?logo=buy-me-a-coffee&style=flat" alt="buymeacoffee" data-canonical-src="https://img.shields.io/badge/Coffee-Donate-%23FF813F.svg?logo=buy-me-a-coffee&style=flat" style="max-width:100%;"></a>
+  <a href="https://buymeacoffee.com/phyzical" rel="nofollow"><img src="https://img.shields.io/badge/Coffee-Donate-%23FF813F.svg?logo=buy-me-a-coffee&style=flat" alt="buymeacoffee" data-canonical-src="https://img.shields.io/badge/Coffee-Donate-%23FF813F.svg?logo=buy-me-a-coffee&style=flat" style="max-width:100%;"></a>
 </p> -->
 
 ## Zamzar App
@@ -58,7 +58,7 @@ npm run prod
 <!-- 
 [![Buy me a coffee][buymeacoffee-shield]][buymeacoffee]
 
-[buymeacoffee]: https://xx
+[buymeacoffee]: https://buymeacoffee.com/phyzical
 [buymeacoffee-shield]: https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png -->
 
 ### License
